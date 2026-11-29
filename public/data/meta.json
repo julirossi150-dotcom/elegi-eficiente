@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:30:31.508Z",
+  "generatedAt": "2026-11-29T18:33:23.365Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 302,
-      "withConsumption": 248,
-      "withPrice": 302
+      "count": 297,
+      "withConsumption": 247,
+      "withPrice": 297
     },
     {
       "id": "aires",
-      "count": 189,
-      "withConsumption": 132,
-      "withPrice": 189
+      "count": 187,
+      "withConsumption": 130,
+      "withPrice": 187
     },
     {
       "id": "lavarropas",
-      "count": 142,
+      "count": 141,
       "withConsumption": 124,
-      "withPrice": 142
+      "withPrice": 141
     },
     {
       "id": "calefones",
@@ -28,9 +28,9 @@
     },
     {
       "id": "termotanques",
-      "count": 149,
-      "withConsumption": 149,
-      "withPrice": 149
+      "count": 148,
+      "withConsumption": 148,
+      "withPrice": 148
     },
     {
       "id": "calefactores",
@@ -45,14 +45,14 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 560
+      "products": 556
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 1011
+      "products": 1000
     },
     {
       "id": "naldo",
@@ -66,7 +66,7 @@
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1335
+      "products": 1330
     },
     {
       "id": "jumbo",
@@ -87,21 +87,21 @@
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 269
+      "products": 267
     },
     {
       "id": "bringeri",
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 213
+      "products": 211
     },
     {
       "id": "masonline",
       "name": "Más Online (Changomas)",
       "url": "https://www.masonline.com.ar",
       "ok": true,
-      "products": 107
+      "products": 108
     },
     {
       "id": "whirlpool",
