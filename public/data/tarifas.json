@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T23:11:26.347Z",
+  "generatedAt": "2026-12-02T07:45:31.789Z",
   "vat": 0.21,
   "electricity": {
-    "perKwh": 197.2,
-    "period": "11/2026",
-    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument"
+    "perKwh": 204.4,
+    "period": "12/2026",
+    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument"
   },
   "gas": {
     "since": "01/11/2026",
