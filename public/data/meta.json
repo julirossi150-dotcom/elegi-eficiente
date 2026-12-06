@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:57:42.325Z",
+  "generatedAt": "2026-12-06T18:51:35.945Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 297,
-      "withConsumption": 246,
-      "withPrice": 297
+      "count": 295,
+      "withConsumption": 244,
+      "withPrice": 295
     },
     {
       "id": "aires",
       "count": 184,
-      "withConsumption": 128,
+      "withConsumption": 129,
       "withPrice": 184
     },
     {
       "id": "lavarropas",
-      "count": 140,
-      "withConsumption": 121,
-      "withPrice": 140
+      "count": 142,
+      "withConsumption": 123,
+      "withPrice": 142
     },
     {
       "id": "calefones",
-      "count": 26,
-      "withConsumption": 26,
-      "withPrice": 26
+      "count": 27,
+      "withConsumption": 27,
+      "withPrice": 27
     },
     {
       "id": "termotanques",
-      "count": 127,
-      "withConsumption": 127,
-      "withPrice": 127
+      "count": 126,
+      "withConsumption": 126,
+      "withPrice": 126
     },
     {
       "id": "calefactores",
@@ -45,28 +45,28 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 558
+      "products": 554
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 969
+      "products": 967
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 302
+      "products": 300
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1316
+      "products": 1317
     },
     {
       "id": "jumbo",
@@ -80,7 +80,7 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 213
+      "products": 212
     },
     {
       "id": "castillo",
@@ -94,7 +94,7 @@
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 228
+      "products": 227
     },
     {
       "id": "masonline",
