@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:41:42.134Z",
+  "generatedAt": "2026-12-08T22:18:34.898Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 289,
-      "withConsumption": 239,
-      "withPrice": 289
+      "count": 288,
+      "withConsumption": 238,
+      "withPrice": 288
     },
     {
       "id": "aires",
-      "count": 186,
-      "withConsumption": 127,
-      "withPrice": 186
+      "count": 187,
+      "withConsumption": 129,
+      "withPrice": 187
     },
     {
       "id": "lavarropas",
-      "count": 142,
+      "count": 143,
       "withConsumption": 123,
-      "withPrice": 142
+      "withPrice": 143
     },
     {
       "id": "calefones",
@@ -52,21 +52,21 @@
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 962
+      "products": 958
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 297
+      "products": 296
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1279
+      "products": 1276
     },
     {
       "id": "jumbo",
@@ -80,7 +80,7 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 211
+      "products": 210
     },
     {
       "id": "castillo",
@@ -94,7 +94,7 @@
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 222
+      "products": 224
     },
     {
       "id": "masonline",
@@ -122,7 +122,7 @@
       "name": "BGH (oficial)",
       "url": "https://www.bgh.com.ar",
       "ok": true,
-      "products": 34
+      "products": 35
     },
     {
       "id": "liliana",
