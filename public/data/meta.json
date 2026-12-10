@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:18:34.898Z",
+  "generatedAt": "2026-12-10T01:01:50.157Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 288,
-      "withConsumption": 238,
-      "withPrice": 288
+      "count": 289,
+      "withConsumption": 241,
+      "withPrice": 289
     },
     {
       "id": "aires",
-      "count": 187,
-      "withConsumption": 129,
-      "withPrice": 187
+      "count": 186,
+      "withConsumption": 127,
+      "withPrice": 186
     },
     {
       "id": "lavarropas",
-      "count": 143,
+      "count": 144,
       "withConsumption": 123,
-      "withPrice": 143
+      "withPrice": 144
     },
     {
       "id": "calefones",
@@ -45,14 +45,14 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 557
+      "products": 569
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 958
+      "products": 976
     },
     {
       "id": "naldo",
@@ -66,7 +66,7 @@
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1276
+      "products": 1291
     },
     {
       "id": "jumbo",
@@ -87,21 +87,21 @@
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 266
+      "products": 265
     },
     {
       "id": "bringeri",
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 224
+      "products": 222
     },
     {
       "id": "masonline",
       "name": "Más Online (Changomas)",
       "url": "https://www.masonline.com.ar",
       "ok": true,
-      "products": 107
+      "products": 98
     },
     {
       "id": "whirlpool",
@@ -115,7 +115,7 @@
       "name": "Electrolux (oficial)",
       "url": "https://www.tienda.electrolux.com.ar",
       "ok": true,
-      "products": 27
+      "products": 29
     },
     {
       "id": "bgh",
