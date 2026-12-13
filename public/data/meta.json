@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T03:21:28.936Z",
+  "generatedAt": "2026-12-13T02:05:35.024Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 282,
-      "withConsumption": 236,
-      "withPrice": 282
+      "count": 278,
+      "withConsumption": 234,
+      "withPrice": 278
     },
     {
       "id": "aires",
-      "count": 168,
-      "withConsumption": 121,
-      "withPrice": 168
+      "count": 165,
+      "withConsumption": 119,
+      "withPrice": 165
     },
     {
       "id": "lavarropas",
-      "count": 141,
-      "withConsumption": 121,
-      "withPrice": 141
+      "count": 140,
+      "withConsumption": 120,
+      "withPrice": 140
     },
     {
       "id": "calefones",
@@ -28,15 +28,15 @@
     },
     {
       "id": "termotanques",
-      "count": 119,
-      "withConsumption": 119,
-      "withPrice": 119
+      "count": 117,
+      "withConsumption": 117,
+      "withPrice": 117
     },
     {
       "id": "calefactores",
-      "count": 491,
-      "withConsumption": 491,
-      "withPrice": 491
+      "count": 485,
+      "withConsumption": 485,
+      "withPrice": 485
     }
   ],
   "stores": [
@@ -45,28 +45,28 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 579
+      "products": 577
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 982
+      "products": 984
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 293
+      "products": 292
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1294
+      "products": 1298
     },
     {
       "id": "jumbo",
@@ -87,21 +87,21 @@
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 208
+      "products": 206
     },
     {
       "id": "bringeri",
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 219
+      "products": 217
     },
     {
       "id": "masonline",
       "name": "Más Online (Changomas)",
       "url": "https://www.masonline.com.ar",
       "ok": true,
-      "products": 97
+      "products": 98
     },
     {
       "id": "whirlpool",
@@ -122,7 +122,7 @@
       "name": "BGH (oficial)",
       "url": "https://www.bgh.com.ar",
       "ok": true,
-      "products": 34
+      "products": 35
     },
     {
       "id": "liliana",
