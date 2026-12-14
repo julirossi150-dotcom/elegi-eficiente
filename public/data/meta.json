@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T02:05:35.024Z",
+  "generatedAt": "2026-12-14T01:46:47.742Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 278,
-      "withConsumption": 234,
-      "withPrice": 278
+      "count": 281,
+      "withConsumption": 235,
+      "withPrice": 281
     },
     {
       "id": "aires",
-      "count": 165,
+      "count": 163,
       "withConsumption": 119,
-      "withPrice": 165
+      "withPrice": 163
     },
     {
       "id": "lavarropas",
-      "count": 140,
+      "count": 141,
       "withConsumption": 120,
-      "withPrice": 140
+      "withPrice": 141
     },
     {
       "id": "calefones",
@@ -45,28 +45,28 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 577
+      "products": 576
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 984
+      "products": 974
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 292
+      "products": 291
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1298
+      "products": 1294
     },
     {
       "id": "jumbo",
@@ -94,7 +94,7 @@
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 217
+      "products": 216
     },
     {
       "id": "masonline",
@@ -122,7 +122,7 @@
       "name": "BGH (oficial)",
       "url": "https://www.bgh.com.ar",
       "ok": true,
-      "products": 35
+      "products": 34
     },
     {
       "id": "liliana",
