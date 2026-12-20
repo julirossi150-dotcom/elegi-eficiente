@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:01:24.268Z",
+  "generatedAt": "2026-12-20T16:13:10.950Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 293,
-      "withConsumption": 246,
-      "withPrice": 293
+      "count": 291,
+      "withConsumption": 244,
+      "withPrice": 291
     },
     {
       "id": "aires",
@@ -16,9 +16,9 @@
     },
     {
       "id": "lavarropas",
-      "count": 139,
-      "withConsumption": 119,
-      "withPrice": 139
+      "count": 138,
+      "withConsumption": 118,
+      "withPrice": 138
     },
     {
       "id": "calefones",
@@ -34,9 +34,9 @@
     },
     {
       "id": "calefactores",
-      "count": 483,
-      "withConsumption": 483,
-      "withPrice": 483
+      "count": 484,
+      "withConsumption": 484,
+      "withPrice": 484
     }
   ],
   "stores": [
@@ -52,21 +52,21 @@
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 986
+      "products": 979
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 283
+      "products": 284
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1298
+      "products": 1297
     },
     {
       "id": "jumbo",
@@ -94,14 +94,14 @@
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 212
+      "products": 214
     },
     {
       "id": "masonline",
       "name": "Más Online (Changomas)",
       "url": "https://www.masonline.com.ar",
       "ok": true,
-      "products": 100
+      "products": 99
     },
     {
       "id": "whirlpool",
