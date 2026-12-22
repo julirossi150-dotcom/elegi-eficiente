@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:49:44.377Z",
+  "generatedAt": "2026-12-22T17:38:34.604Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 295,
-      "withConsumption": 247,
-      "withPrice": 295
+      "count": 293,
+      "withConsumption": 246,
+      "withPrice": 293
     },
     {
       "id": "aires",
@@ -16,9 +16,9 @@
     },
     {
       "id": "lavarropas",
-      "count": 140,
-      "withConsumption": 120,
-      "withPrice": 140
+      "count": 142,
+      "withConsumption": 122,
+      "withPrice": 142
     },
     {
       "id": "calefones",
@@ -28,9 +28,9 @@
     },
     {
       "id": "termotanques",
-      "count": 117,
-      "withConsumption": 117,
-      "withPrice": 117
+      "count": 120,
+      "withConsumption": 120,
+      "withPrice": 120
     },
     {
       "id": "calefactores",
@@ -45,28 +45,28 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 581
+      "products": 582
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 981
+      "products": 972
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 277
+      "products": 279
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1299
+      "products": 1295
     },
     {
       "id": "jumbo",
@@ -80,21 +80,21 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 211
+      "products": 210
     },
     {
       "id": "castillo",
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 131
+      "products": 133
     },
     {
       "id": "bringeri",
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 215
+      "products": 221
     },
     {
       "id": "masonline",
