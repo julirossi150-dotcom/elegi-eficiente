@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:18:30.535Z",
+  "generatedAt": "2026-12-25T17:26:02.068Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 301,
-      "withConsumption": 251,
-      "withPrice": 301
+      "count": 296,
+      "withConsumption": 246,
+      "withPrice": 296
     },
     {
       "id": "aires",
-      "count": 154,
+      "count": 153,
       "withConsumption": 109,
-      "withPrice": 154
+      "withPrice": 153
     },
     {
       "id": "lavarropas",
@@ -34,9 +34,9 @@
     },
     {
       "id": "calefactores",
-      "count": 490,
-      "withConsumption": 490,
-      "withPrice": 490
+      "count": 485,
+      "withConsumption": 485,
+      "withPrice": 485
     }
   ],
   "stores": [
@@ -52,14 +52,14 @@
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 987
+      "products": 986
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 281
+      "products": 280
     },
     {
       "id": "carrefour",
@@ -80,7 +80,7 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 210
+      "products": 209
     },
     {
       "id": "castillo",
@@ -122,7 +122,7 @@
       "name": "BGH (oficial)",
       "url": "https://www.bgh.com.ar",
       "ok": true,
-      "products": 37
+      "products": 35
     },
     {
       "id": "liliana",
