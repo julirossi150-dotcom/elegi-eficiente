@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:26:02.068Z",
+  "generatedAt": "2026-12-26T16:41:21.058Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 296,
-      "withConsumption": 246,
-      "withPrice": 296
+      "count": 297,
+      "withConsumption": 248,
+      "withPrice": 297
     },
     {
       "id": "aires",
-      "count": 153,
+      "count": 152,
       "withConsumption": 109,
-      "withPrice": 153
+      "withPrice": 152
     },
     {
       "id": "lavarropas",
@@ -28,9 +28,9 @@
     },
     {
       "id": "termotanques",
-      "count": 126,
-      "withConsumption": 126,
-      "withPrice": 126
+      "count": 125,
+      "withConsumption": 125,
+      "withPrice": 125
     },
     {
       "id": "calefactores",
@@ -45,14 +45,14 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 577
+      "products": 574
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 986
+      "products": 982
     },
     {
       "id": "naldo",
@@ -87,7 +87,7 @@
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 136
+      "products": 143
     },
     {
       "id": "bringeri",
