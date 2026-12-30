@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:04:35.898Z",
+  "generatedAt": "2026-12-30T20:50:18.349Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 288,
-      "withConsumption": 240,
-      "withPrice": 288
+      "count": 292,
+      "withConsumption": 242,
+      "withPrice": 292
     },
     {
       "id": "aires",
-      "count": 154,
-      "withConsumption": 108,
-      "withPrice": 154
+      "count": 152,
+      "withConsumption": 105,
+      "withPrice": 152
     },
     {
       "id": "lavarropas",
-      "count": 140,
-      "withConsumption": 119,
-      "withPrice": 140
+      "count": 141,
+      "withConsumption": 121,
+      "withPrice": 141
     },
     {
       "id": "calefones",
@@ -45,28 +45,28 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 574
+      "products": 572
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 963
+      "products": 960
     },
     {
       "id": "naldo",
       "name": "Naldo",
       "url": "https://www.naldo.com.ar",
       "ok": true,
-      "products": 261
+      "products": 264
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1291
+      "products": 1281
     },
     {
       "id": "jumbo",
@@ -80,28 +80,28 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 207
+      "products": 204
     },
     {
       "id": "castillo",
       "name": "Castillo",
       "url": "https://www.castillo.com.ar",
       "ok": true,
-      "products": 150
+      "products": 182
     },
     {
       "id": "bringeri",
       "name": "Bringeri",
       "url": "https://www.bringeri.com.ar",
       "ok": true,
-      "products": 216
+      "products": 219
     },
     {
       "id": "masonline",
       "name": "Más Online (Changomas)",
       "url": "https://www.masonline.com.ar",
       "ok": true,
-      "products": 92
+      "products": 89
     },
     {
       "id": "whirlpool",
