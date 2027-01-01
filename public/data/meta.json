@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:05:52.642Z",
+  "generatedAt": "2027-01-01T18:15:17.817Z",
   "categories": [
     {
       "id": "heladeras",
-      "count": 301,
-      "withConsumption": 251,
-      "withPrice": 301
+      "count": 289,
+      "withConsumption": 240,
+      "withPrice": 289
     },
     {
       "id": "aires",
@@ -34,9 +34,9 @@
     },
     {
       "id": "calefactores",
-      "count": 492,
-      "withConsumption": 492,
-      "withPrice": 492
+      "count": 487,
+      "withConsumption": 487,
+      "withPrice": 487
     }
   ],
   "stores": [
@@ -45,14 +45,14 @@
       "name": "Cetrogar",
       "url": "https://www.cetrogar.com.ar",
       "ok": true,
-      "products": 571
+      "products": 570
     },
     {
       "id": "oncity",
       "name": "OnCity",
       "url": "https://www.oncity.com",
       "ok": true,
-      "products": 971
+      "products": 969
     },
     {
       "id": "naldo",
@@ -66,7 +66,7 @@
       "name": "Carrefour",
       "url": "https://www.carrefour.com.ar",
       "ok": true,
-      "products": 1294
+      "products": 1291
     },
     {
       "id": "jumbo",
@@ -80,7 +80,7 @@
       "name": "Easy",
       "url": "https://www.easy.com.ar",
       "ok": true,
-      "products": 205
+      "products": 206
     },
     {
       "id": "castillo",
@@ -122,7 +122,7 @@
       "name": "BGH (oficial)",
       "url": "https://www.bgh.com.ar",
       "ok": true,
-      "products": 41
+      "products": 40
     },
     {
       "id": "liliana",
